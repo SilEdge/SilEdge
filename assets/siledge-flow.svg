@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="SilEdge animated light flow">
+  <defs>
+    <linearGradient id="flow" x1="-1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#52555b" stop-opacity="0"/>
+      <stop offset=".34" stop-color="#a9adb4" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".66" stop-color="#a9adb4" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#52555b" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="3.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="72" rx="18" fill="#111317"/>
+  <path d="M18 43 C150 10 246 60 363 35 S580 16 704 39 S826 54 882 29"
+        fill="none" stroke="#2d3036" stroke-width="1.2"/>
+  <path d="M18 43 C150 10 246 60 363 35 S580 16 704 39 S826 54 882 29"
+        fill="none" stroke="url(#flow)" stroke-width="2.2" filter="url(#glow)"/>
+  <circle r="3.2" fill="#fff" filter="url(#glow)">
+    <animateMotion dur="5.6s" repeatCount="indefinite"
+      path="M18 43 C150 10 246 60 363 35 S580 16 704 39 S826 54 882 29"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="5.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
