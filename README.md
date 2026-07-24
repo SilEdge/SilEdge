@@ -60,43 +60,14 @@ I build full-stack applications and enjoy turning ideas into clean, useful digit
 ## GitHub
 
 <div align="center">
-  <img
-    width="98%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SilEdge&theme=github_dark&title_color=ffffff&text_color=c9c9c7&bg_color=15171a&border_color=333333&chart_color=858585&animation=load"
-    alt="SilEdge profile details"
-  >
-
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SilEdge&theme=github_dark&title_color=ffffff&text_color=c9c9c7&bg_color=15171a&border_color=333333&icon_color=c9c9c7&animation=rise"
-    alt="SilEdge GitHub statistics"
-  >
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SilEdge&theme=github_dark&title_color=ffffff&text_color=c9c9c7&bg_color=15171a&border_color=333333&chart_color=858585&animation=draw"
-    alt="SilEdge languages"
-  >
-
-  <img
-    width="98%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SilEdge&bg_color=15171A&color=C9C9C7&line=FFFFFF&point=858585&area_color=858585&area=true&hide_border=true&custom_title=Contribution%20activity"
-    alt="SilEdge contribution activity"
-  >
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SilEdge&theme=github_dark" alt="SilEdge profile details">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SilEdge&theme=github_dark" alt="SilEdge GitHub statistics"><img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SilEdge&theme=github_dark" alt="SilEdge languages">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=SilEdge&bg_color=0D1117&color=FFFFFF&line=B7BBC2&point=FFFFFF&area_color=6E737B&area=true&hide_border=true&custom_title=Contribution%20activity" alt="SilEdge contribution activity">
 </div>
-
-<!--
-Когда появятся готовые проекты, убери эти строки комментария и заполни блок:
 
 ## Selected work
 
-### Project name
-
-Short description of the project and the problem it solves.
-
-- Live: https://example.com
-- Code: https://github.com/SilEdge/project
-- Stack: TypeScript, React, Node.js
--->
+`SaleRadar` · `Beltrust` · `Spadchina`
 
 <div align="center">
   <sub>SilEdge · Nikita Silin</sub>
